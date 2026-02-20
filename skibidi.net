@@ -1,0 +1,1 @@
+getgenv().Identifier = "404-service-main" loadstring(game:HttpGet("https://api.nexar.to/scripts/Loader.lua"))()
